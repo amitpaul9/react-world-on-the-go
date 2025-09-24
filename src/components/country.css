@@ -1,0 +1,12 @@
+.country{
+    border: 2px solid tomato;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.country-visited{
+    border:2px solid green;
+    
+}
